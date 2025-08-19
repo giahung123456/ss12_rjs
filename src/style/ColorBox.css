@@ -1,0 +1,23 @@
+.Box{
+    display: flex;
+     gap: 10px;
+}
+.box {
+    width: 200px;
+    height: 200px;
+      display: flex;
+      
+      color: white;
+      justify-Content: center;
+      align-Items: center;
+      
+}
+#a{
+    background-color: red;
+}
+#b{
+    background-color: blue;
+}
+#c{
+    background-color: green;
+}
